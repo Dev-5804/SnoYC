@@ -1,0 +1,64 @@
+.process-section {
+  background: var(--bg-page);
+  position: relative;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 60px 40px;
+  position: relative;
+}
+
+.process-step {
+  position: relative;
+}
+
+.step-number {
+  font-family: 'Inter', Arial, sans-serif;
+  font-weight: 900;
+  font-size: 4rem;
+  color: var(--border-medium);
+  line-height: 1;
+  margin-bottom: 20px;
+  transition: color 0.3s ease;
+}
+
+.process-step:hover .step-number {
+  color: var(--brand-primary);
+}
+
+.step-content {
+  position: relative;
+}
+
+.step-icon {
+  color: var(--brand-primary);
+  margin-bottom: 16px;
+  transition: transform 0.3s ease;
+}
+
+.process-step:hover .step-icon {
+  transform: translateY(-4px);
+}
+
+.step-title {
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.step-description {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .process-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .step-number {
+    font-size: 3rem;
+  }
+}
